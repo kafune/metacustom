@@ -50,6 +50,19 @@ Como é tudo estático, publique de graça no **GitHub Pages** ou **Netlify**:
 
 Depois é só gerar os links a partir da URL pública.
 
+## Deploy no Dokploy
+
+Projeto pronto pra Dokploy (não precisa de Dockerfile — há o build type **Static**;
+o `Dockerfile` nginx incluído é só alternativa/portabilidade).
+
+1. **Repo Git**: suba este repositório pro GitHub/Gitea.
+2. No Dokploy: **Create Application** → conecte o provedor Git → selecione o repo e a branch `main`.
+3. **Build Type = Static** (publish/build path = raiz; deixe em branco/`/`). Clique **Deploy**.
+4. **Domains** → adicione seu domínio, **Container Port = 80**, ative **HTTPS (Let's Encrypt)**.
+5. **DNS**: crie um registro **A** do subdomínio apontando pro IP do servidor do Dokploy.
+
+A cada `git push` na branch, o Dokploy re-deploya sozinho (se o auto-deploy/webhook estiver ligado).
+
 ## Estrutura
 
 ```
