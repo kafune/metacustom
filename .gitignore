@@ -1,0 +1,7 @@
+# logs e lixo de SO
+*.log
+.DS_Store
+Thumbs.db
+
+# dependências (não usamos, mas por garantia)
+node_modules/

@@ -1,0 +1,9 @@
+# não servir/empacotar coisas de desenvolvimento
+.git
+.gitignore
+Dockerfile
+.dockerignore
+README.md
+*.log
+node_modules
+.DS_Store
